@@ -1,5 +1,7 @@
 # Gloryleague Taps
 
+**DEPRECATED: onnxruntime from homebrew is now built with CoreML on**
+
 ## How do I install these formulae?
 
 `brew install gloryleague/taps/<formula>`
